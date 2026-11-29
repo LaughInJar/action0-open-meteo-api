@@ -25,4 +25,4 @@ The subpackages: :py:mod:`~action0.open_meteo.forecast`,
 :py:mod:`~action0.open_meteo.geocoding`.
 """
 
-__version__: str = "0.1.0"
+__version__: str = "0.2.0"
